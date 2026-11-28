@@ -5,19 +5,18 @@
 ## 📌 About Me
 - 💡 <em>Full Stack Web Developer with expertise in building production-grade applications across React, Next.js, and Node.js ecosystems. Proven track record of delivering AI-powered systems, RAG implementations, and large-scale automation solutions with measurable business impact.</em>
 
-## 📊 GitHub Stats & Trophies
+## 📊 GitHub Stats & Activity
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=yasirkhan3806&hide_border=true&background=041C32&stroke=5EEAD4&ring=2DD4BF&fire=2DD4BF&currStreakNum=CCFBF1&sideNums=99F6E4&currStreakLabel=FDE68A&sideLabels=D1FAE5&dates=67E8F9" alt="GitHub Streak" />
 </p>
 
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=yasirkhan3806&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=yasirkhan3806&theme=github-dark&mode=dark" alt="Yasir Khan's GitHub Trophies" />
+  <img width="100%" src="./profile/stats.svg" alt="GitHub Statistics" />
 </p>
+
 <p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=yasirkhan3806&theme=github-dark&mode=dark" alt="yasirkhan3806's Activity Graph" />
+  <img width="100%" src="./profile/heatmap.svg" alt="Contribution Activity" />
 </p>
 
 ## 🛠️ Languages & Tools
