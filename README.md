@@ -7,8 +7,7 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <!-- <img src="https://www.gitskins.com/api/section/stats?username=yasirkhan3806&theme=github-dark&mode=dark" alt="yasirkhan3806's GitHub Stats" width="49%" /> -->
-  <img src="https://streak-stats.demolab.com/?user=yasirkhan3806&theme=nightowl&hide_border=true&cache_seconds=86400" alt="yasirkhan3806's GitHub Streak"  />
+  <img src="https://streak-stats.demolab.com?user=yasirkhan3806&hide_border=true&background=041C32&stroke=5EEAD4&ring=2DD4BF&fire=2DD4BF&currStreakNum=CCFBF1&sideNums=99F6E4&currStreakLabel=FDE68A&sideLabels=D1FAE5&dates=67E8F9" alt="GitHub Streak" />
 </p>
 
 <!-- <p align="center">
